@@ -1,6 +1,6 @@
-# Weather Forecast App
+# weather-forecast-app
 
-A modern, responsive weather app with live forecast, animated icons, and city search. Perfect for portfolio and mobile use.
+A modern, responsive weather website with live forecast, animated icons, and city search. Works well in the browser on desktop and mobile—ideal for a portfolio piece.
 
 ## Features
 - Live weather data for any city (Open-Meteo API)
@@ -11,7 +11,7 @@ A modern, responsive weather app with live forecast, animated icons, and city se
 - Fast city search with geolocation support
 
 ## Demo
-Add a link to your deployed app here (e.g., Netlify, Vercel, GitHub Pages).
+Add a link to your deployed site here (e.g., Netlify, Vercel, GitHub Pages).
 
 ## Screenshots
 Add screenshots here to showcase the UI on desktop and mobile.
@@ -19,7 +19,7 @@ Add screenshots here to showcase the UI on desktop and mobile.
 ## Getting Started
 1. Clone the repository:
    ```
-   git clone https://github.com/your-username/weather-forecast-app.git
+   git clone https://github.com/kseniach123-stack/weather-forecast-app.git
    ```
 2. Open the folder in your code editor.
 3. Use a local server (e.g., Live Server in VS Code) to avoid CORS issues.
@@ -32,7 +32,7 @@ Add screenshots here to showcase the UI on desktop and mobile.
 - Open-Meteo API
 
 ## Author
-Ksenia — [GitHub](https://github.com/your-username)
+Ksenia — [GitHub](https://github.com/kseniach123-stack)
 
 ## License
 This project is open source and free to use.
