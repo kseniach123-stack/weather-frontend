@@ -17,7 +17,7 @@ const mime = {
 http
   .createServer((req, res) => {
     let urlPath = decodeURIComponent(req.url.split("?")[0]);
-    if (urlPath === "/") urlPath = "/index1.html";
+    if (urlPath === "/") urlPath = "/index.html";
     const filePath = path.join(root, urlPath.replace(/^\//, ""));
     if (!filePath.startsWith(root)) {
       res.writeHead(403);
@@ -34,5 +34,5 @@ http
     });
   })
   .listen(port, "127.0.0.1", () => {
-    console.log(`http://127.0.0.1:${port}/index1.html`);
+    console.log(`http://127.0.0.1:${port}/`);
   });

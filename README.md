@@ -23,7 +23,7 @@ Add screenshots here to showcase the UI on desktop and mobile.
    ```
 2. Open the folder in your code editor.
 3. Use a local server (e.g., Live Server in VS Code) to avoid CORS issues.
-4. Open `index1.html` in your browser.
+4. Open `index.html` in your browser (or the site root `/` if you use `dev-server.js`).
 
 ## Technologies Used
 - HTML5, CSS3 (Flexbox, media queries)
