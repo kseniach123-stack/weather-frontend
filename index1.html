@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Weather Forecast Page</title>
+    <script type="module" src="https://unpkg.com/@dotlottie/player-component@2.7.12/dist/dotlottie-player.mjs"></script>
+    <link rel="icon" href="weather icons/partly cloudy.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="media.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;400;500;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <header>
+        <h1 class="logo">
+            <img src="logo.svg" alt="Weather Logo">
+            <span>Weather <br><span class="forecast-text">Forecast</span></span>
+        </h1>
+
+        <div class="header-search">
+            <form action="#" id="city-form">
+                <div class="search-combo">
+                    <input type="text" id="city-input" placeholder="Enter a city..." name="q" autocomplete="off" aria-autocomplete="list" aria-controls="city-suggestions" aria-expanded="false">
+                    <ul id="city-suggestions" class="city-suggestions hidden" role="listbox" hidden></ul>
+                </div>
+                <button type="submit">Search</button>
+            </form>
+        </div>
+    </header>
+
+    <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+    <main>
+        <div id="loading" class="loading hidden" aria-live="polite" aria-busy="true">
+            <div class="loading-card glass">
+                <span class="loading-spinner" aria-hidden="true"></span>
+                <span>Loading weather…</span>
+            </div>
+        </div>
+        <section class="weather-info glass" aria-label="Current weather">
+            <div class="info-content">
+                <h2 id="city-name">Your Location <span id="temp">--°C</span></h2>
+                <div class="current-meta">
+                    <span id="current-time">--:--</span>
+                    <span id="current-date">--</span>
+                </div>
+                <p id="temp-feels">Feels like <span class="feels-value">--°C</span></p>
+                <ul class="current-details">
+                    <li>Humidity <span id="humidity">--%</span></li>
+                    <li>Wind <span id="wind">-- km/h</span></li>
+                    <li>Pressure <span id="pressure">-- hPa</span></li>
+                    <li>Visibility <span id="visibility">-- km</span></li>
+                </ul>
+            </div>
+            <div class="lottie-container">
+                <dotlottie-player
+                    id="main-lottie"
+                    src="Lottie/sunny.json"
+                    background="transparent"
+                    speed="1"
+                    style="width: 400px; height: 400px;"
+                    loop
+                    autoplay>
+                </dotlottie-player>
+            </div>
+        </section>
+
+        <section class="grid" id="forecast-grid" aria-label="14-day forecast"></section>
+
+    </main>
+
+    <footer>
+        <p>
+            Coded by <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer">Ksenia</a>
+        </p>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>
